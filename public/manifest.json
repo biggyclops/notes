@@ -1,0 +1,17 @@
+{
+  "name": "notes — Accessible Meeting Recorder",
+  "short_name": "notes",
+  "description": "Record and transcribe meetings with live captions, moment flagging, and Google Drive notes sync.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e40af",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
